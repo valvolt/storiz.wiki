@@ -57,4 +57,15 @@ The title is a simple string, which will be displayed at the top of the tile. A 
 
 ### text
 
-The text part is what you are reading right now. It is optional, for example for stories based only on pictures and videos. The text part supports HTML tags such as &lt;b&gt; to make the text <b>bold</b>, for example. For more info on HTML tags, have a look <a href="https://www.w3schools.com/TAGs/">here</a>.
+The text part is what you are reading right now. It is optional, for example for stories based only on pictures and videos. The text part supports HTML tags such as &lt;b&gt; to make the text <b>bold</b>, for example. For more info on HTML tags, have a look <a target="new" href="https://www.w3schools.com/TAGs/">here</a>.
+
+### picture
+
+A picture is also optional. To add one to the tile, you have to do the following:
+- On your computer, go to the folder where you have downloaded the Storiz engine, then enter the /public sub-folder.
+- It is recommended to create a sub-folder for your story if one does not exist already, for example my_folder.
+- Store in this subfolder the picture you want for your tile. You may want to rename your picture if its name contains spaces or special characters.
+- If your picture is named my_picture.png and is stored in /public/my_story, then the "picture" element of your tile should contain "my_folder/my_picture.png"
+
+The picture will be resized to a height of 300 pixels.
+You can find free to use pictures on <a target="new" href="https://pixabay.com">Pixabay.com</a>.
