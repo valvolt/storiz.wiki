@@ -277,16 +277,16 @@ Back to our example, visiting place 1 will give item flag_1 to the player, place
 
 The "requires" let you disable a choice if you are missing an object. Now how to do the opposite? For example, imagine the following: the player can pick a heavy armor or ignore it. Later, the player is given the choice to swim across a river. If the player has picked-up the armor, you want this to lead to the player to drown. To achieve this result, you can do the following:
 
-1- create an item called "armor"
-2- upon starting, assign the player the flag "no_armor"
-3- when the player picks the choice to take the armor, define it as "item": "armor", "uses": "no_armor"
+1. create an item called "armor"
+2. upon starting, assign the player the flag "no_armor"
+3. when the player picks the choice to take the armor, define it as "item": "armor", "uses": "no_armor"
 
 This means that the player will at any point in time either have the flag "no_armor" or the item "armor" but not both.
 
 Now when the choice to swim is given, do the following:
 
-4- create an option where the player can swim, as "requires": "no_armor", "disable": "invisible"
-5- add an option where the player drowns, as "requires": "armor", "disable": "invisible"
+4. create an option where the player can swim, as "requires": "no_armor", "disable": "invisible"
+5. add an option where the player drowns, as "requires": "armor", "disable": "invisible"
 
 What this will do is the following: the player will only see one option, never both. If he has the armor he will be forced to drown, and if he ignored it, he will be forced to pick the option where he can swim.
 
